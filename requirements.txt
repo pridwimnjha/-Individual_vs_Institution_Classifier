@@ -1,0 +1,8 @@
+streamlit
+scikit-learn
+scipy
+pandas
+numpy
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+transformers==4.57.6
